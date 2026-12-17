@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+simulations/ket_qua/*
+simulations/figures/
+illustration_vietnam/du_lieu/*
+illustration_vietnam/ket_qua/*
+illustration_california/du_lieu_tai/*
+illustration_california/ket_qua/*
+!**/.gitkeep
